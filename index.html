@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breville — Cook Like You Mean It</title>
+
+  <!-- SEO -->
+  <meta name="description" content="The Breville Smart Air Fryer. Precision heat, whisper-quiet convection, and a finish that belongs on the counter. Shop now.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Breville — Cook Like You Mean It">
+  <meta property="og:description" content="Precision heat, whisper-quiet convection, and a finish that belongs on the counter.">
+  <meta property="og:image" content="frames/frame_0001.webp">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Breville — Cook Like You Mean It">
+  <meta name="twitter:image" content="frames/frame_0001.webp">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Frame preloads -->
+  <link rel="preload" as="image" href="frames/frame_0001.webp">
+  <link rel="preload" as="image" href="frames/frame_0002.webp">
+  <link rel="preload" as="image" href="frames/frame_0003.webp">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <span class="loader-brand">Breville</span>
+    <div class="loader-track">
+      <div id="loader-bar"></div>
+    </div>
+    <span id="loader-percent">0%</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav>
+      <span class="nav-logo">Breville</span>
+      <ul class="nav-links">
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Recipes</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#" class="nav-cta">Shop Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-standalone">
+    <div class="hero-inner">
+      <span class="section-label">001 / The Air Fryer</span>
+      <h1 class="hero-heading">
+        <span>Cook</span>
+        <span>Like You</span>
+        <span>Mean It.</span>
+      </h1>
+      <p class="hero-tagline">Precision heat. Whisper-quiet convection.<br>A finish that belongs on the counter.</p>
+      <a href="#" class="hero-cta">Shop the Air Fryer</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- CANVAS -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- DARK OVERLAY -->
+  <div id="dark-overlay"></div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" id="marquee-wrap" data-scroll-speed="-30">
+    <div class="marquee-text">BREVILLE &nbsp;&mdash;&nbsp; COOK LIKE YOU MEAN IT &nbsp;&mdash;&nbsp; BREVILLE &nbsp;&mdash;&nbsp; COOK LIKE YOU MEAN IT &nbsp;&mdash;&nbsp; BREVILLE &nbsp;&mdash;&nbsp;</div>
+  </div>
+
+  <!-- SCROLL CONTAINER -->
+  <div id="scroll-container">
+
+    <!-- FEATURE 1: Precision Heat -->
+    <section class="scroll-section section-content align-left"
+             data-enter="10" data-leave="26" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">002 / Precision</span>
+        <h2 class="section-heading">Heat That<br>Listens.</h2>
+        <p class="section-body">Dial in any temperature from 80°F to 450°F in 5° increments. The kind of control that turns weeknight cooking into something worth sitting down for.</p>
+      </div>
+    </section>
+
+    <!-- FEATURE 2: Capacity -->
+    <section class="scroll-section section-content align-right"
+             data-enter="28" data-leave="44" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">003 / Capacity</span>
+        <h2 class="section-heading">Feed the<br>Whole Table.</h2>
+        <p class="section-body">6-quart basket. Enough for a full chicken, a generous tray of fries, or a batch of wings that actually disappears. No second round required.</p>
+      </div>
+    </section>
+
+    <!-- FEATURE 3: Design -->
+    <section class="scroll-section section-content align-left"
+             data-enter="46" data-leave="60" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">004 / Design</span>
+        <h2 class="section-heading">Built to<br>Stay Out.</h2>
+        <p class="section-body">Brushed stainless steel with a profile slim enough to earn permanent counter space. Because appliances you're proud of are appliances you actually use.</p>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="scroll-section section-stats"
+             data-enter="58" data-leave="76" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="450" data-decimals="0">0</span>
+          <span class="stat-suffix">°F</span>
+          <span class="stat-label">Max Temp</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="6" data-decimals="0">0</span>
+          <span class="stat-suffix">qt</span>
+          <span class="stat-label">Basket Size</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="1700" data-decimals="0">0</span>
+          <span class="stat-suffix">W</span>
+          <span class="stat-label">Power</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="30" data-decimals="0">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Less Oil</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="scroll-section section-cta align-left"
+             data-enter="80" data-leave="100" data-animation="fade-up" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">005 / Get Yours</span>
+        <h2 class="section-heading">Ready When<br>You Are.</h2>
+        <p class="section-body">Free shipping. 2-year warranty. Returns on us.</p>
+        <a href="#" class="cta-button">Shop the Air Fryer &rarr;</a>
+        <p class="section-note">Starting at $199.95</p>
+      </div>
+    </section>
+
+  </div><!-- /scroll-container -->
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
